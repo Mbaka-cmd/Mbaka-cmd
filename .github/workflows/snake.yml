@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile visuals
 
 on:
   schedule:
@@ -15,13 +15,38 @@ jobs:
     permissions:
       contents: write   # needed only to publish the generated SVGs to the "output" branch
     steps:
+      - name: Generate public stats card
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          mkdir -p dist
+          DATA=$(gh api graphql -F login="$LOGIN" -f query='query($login:String!){user(login:$login){followers{totalCount} repositories(privacy:PUBLIC,ownerAffiliations:OWNER){totalCount} contributionsCollection{contributionCalendar{totalContributions}}}}' --jq '.data.user')
+          REPOS=$(echo "$DATA" | jq -r '.repositories.totalCount')
+          FOLLOWERS=$(echo "$DATA" | jq -r '.followers.totalCount')
+          CONTRIB=$(echo "$DATA" | jq -r '.contributionsCollection.contributionCalendar.totalContributions')
+          cat > dist/profile-stats.svg <<SVG
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 120" width="760" height="120" role="img" aria-label="Public GitHub statistics">
+            <rect x="1" y="1" width="758" height="118" rx="8" fill="#21131B" stroke="#B77A91" stroke-opacity="0.5"/>
+            <g font-family="Montserrat,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+              <text x="127" y="64" font-size="40" font-weight="800" fill="#F5E8EC">$REPOS</text>
+              <text x="127" y="94" font-size="15" fill="#B77A91">PUBLIC REPOSITORIES</text>
+              <text x="380" y="64" font-size="40" font-weight="800" fill="#F5E8EC">$FOLLOWERS</text>
+              <text x="380" y="94" font-size="15" fill="#B77A91">FOLLOWERS</text>
+              <text x="633" y="64" font-size="40" font-weight="800" fill="#F5E8EC">$CONTRIB</text>
+              <text x="633" y="94" font-size="15" fill="#B77A91">CONTRIBUTIONS, 12 MONTHS</text>
+            </g>
+          </svg>
+          SVG
+
       - name: Generate snake from public contribution data
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=goldenrod
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=goldenrod
+            dist/github-snake.svg?color_snake=rosybrown
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=rosybrown
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

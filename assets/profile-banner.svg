@@ -1,29 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="t d">
-  <title id="t">MBaka-cmd</title>
-  <desc id="d">Software Engineer. Backend and systems architecture.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" role="img" aria-labelledby="t d">
+  <title id="t">Mercy K. Mbaka, Founder and Software Engineer, Adalyn Technologies</title>
+  <desc id="d">Software Built Around Your Business. Backend systems, database architecture, digital infrastructure.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1b1b1b"/>
-      <stop offset="1" stop-color="#0d0d0d"/>
+      <stop offset="0" stop-color="#3B1728"/>
+      <stop offset="1" stop-color="#21131B"/>
     </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#C9A24B" fill-opacity="0.14"/>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#B77A91" fill-opacity="0.16"/>
     </pattern>
   </defs>
-  <rect width="1000" height="260" fill="url(#bg)"/>
-  <rect width="1000" height="260" fill="url(#dots)"/>
-  <rect x="12" y="12" width="976" height="236" fill="none" stroke="#C9A24B" stroke-opacity="0.55"/>
+  <rect width="1000" height="440" fill="url(#bg)"/>
+  <rect width="1000" height="440" fill="url(#dots)"/>
+  <rect x="10" y="10" width="980" height="420" fill="none" stroke="#B77A91" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="10" y="10" width="980" height="64" fill="#171318" fill-opacity="0.55"/>
+  <circle cx="48" cy="42" r="7" fill="#B77A91"/>
+  <circle cx="74" cy="42" r="7" fill="#B77A91" fill-opacity="0.6"/>
+  <circle cx="100" cy="42" r="7" fill="#F5E8EC" fill-opacity="0.5"/>
   <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">
-    <text x="48" y="58" font-size="14" fill="#8A8A8A" letter-spacing="3">// SOFTWARE ENGINEERING</text>
-    <text x="48" y="136" font-size="64" font-weight="700" fill="#EDE6D3">MBaka<tspan fill="#C9A24B">-cmd</tspan></text>
-    <line x1="48" y1="158" x2="360" y2="158" stroke="#C9A24B" stroke-width="2"/>
-    <text x="48" y="194" font-size="20" fill="#EDE6D3">Software Engineer | Backend &amp; Systems Architecture</text>
-    <text x="48" y="226" font-size="14" fill="#C9A24B" letter-spacing="2">DESIGN &#8594; ENGINEER &#8594; DEPLOY</text>
-    <g font-size="14" fill="#8A8A8A">
-      <text x="700" y="84">$ design   --database</text>
-      <text x="700" y="110">$ engineer --backend</text>
-      <text x="700" y="136">$ deploy   --production</text>
-      <text x="700" y="162" fill="#C9A24B">&gt; ready_</text>
+    <text x="132" y="49" font-size="20" fill="#B77A91">mbaka-cmd ~ adalyn</text>
+    <g font-size="16" fill="#B77A91" fill-opacity="0.8">
+      <text x="760" y="34">&#9484;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9488;</text>
+      <text x="760" y="52">&#9474; &gt; build_  &#9474;</text>
+      <text x="760" y="70">&#9492;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9496;</text>
     </g>
+  </g>
+  <g font-family="Montserrat,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="48" y="168" font-size="76" font-weight="800" fill="#F5E8EC">MERCY K. MBAKA</text>
+    <text x="50" y="216" font-size="30" font-weight="500" fill="#B77A91" letter-spacing="3">FOUNDER &amp; SOFTWARE ENGINEER</text>
+    <text x="50" y="258" font-size="30" font-weight="500" fill="#F5E8EC" letter-spacing="3">ADALYN TECHNOLOGIES</text>
+    <line x1="50" y1="282" x2="330" y2="282" stroke="#B77A91" stroke-width="3"/>
+    <text x="50" y="322" font-size="28" font-style="italic" fill="#F5E8EC">Software Built Around Your Business.</text>
+  </g>
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">
+    <text x="50" y="370" font-size="21" fill="#F5E8EC" fill-opacity="0.85">BACKEND SYSTEMS | DATABASE ARCHITECTURE | DIGITAL INFRASTRUCTURE</text>
+    <text x="50" y="408" font-size="24" fill="#B77A91">THINK &#8594; DESIGN &#8594; BUILD &#8594; DEPLOY</text>
   </g>
 </svg>
