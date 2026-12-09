@@ -164,6 +164,6 @@ I believe in discipline, continuous learning and building things that matter.
 
 **Software Built Around Your Business.**
 
-[Website](https://adalyntechnologies.co.ke/) Â· [LinkedIn](https://www.linkedin.com/in/mercy-mbaka-4b4036354/) Â· [GitHub](https://github.com/Mbaka-cmd)
+[Website](https://adalyntechnologies.co.ke/) &middot; [LinkedIn](https://www.linkedin.com/in/mercy-mbaka-4b4036354/) &middot; [GitHub](https://github.com/Mbaka-cmd)
 
 </div>
