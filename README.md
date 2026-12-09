@@ -15,7 +15,7 @@ Founder of [Adalyn Technologies](https://adalyntechnologies.co.ke/)
 
 ## ENGINEERING ACTIVITY
 
-Public data only. Most of my work is in private repositories.
+Most of my work is in private repositories. Contribution counts include private activity; repository names and code stay private.
 
 <p align="center">
   <img src="https://ghchart.rshah.org/Mbaka-cmd" alt="Public contribution heatmap" width="100%">
@@ -164,6 +164,6 @@ I believe in discipline, continuous learning and building things that matter.
 
 **Software Built Around Your Business.**
 
-[Website](https://adalyntechnologies.co.ke/) · [LinkedIn](https://www.linkedin.com/in/mercy-mbaka-4b4036354/) · [GitHub](https://github.com/Mbaka-cmd)
+[Website](https://adalyntechnologies.co.ke/) Â· [LinkedIn](https://www.linkedin.com/in/mercy-mbaka-4b4036354/) Â· [GitHub](https://github.com/Mbaka-cmd)
 
 </div>
