@@ -18,11 +18,11 @@ Founder of [Adalyn Technologies](https://adalyntechnologies.co.ke/)
 Public data only. Most of my work is in private repositories.
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/B77A91/Mbaka-cmd" alt="Public contribution heatmap" width="100%">
+  <img src="https://ghchart.rshah.org/Mbaka-cmd" alt="Public contribution heatmap" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mbaka-cmd&background=21131B&hide_border=true&ring=B77A91&fire=B77A91&currStreakNum=F5E8EC&sideNums=F5E8EC&currStreakLabel=B77A91&sideLabels=F5E8EC&dates=B77A91" alt="Public contribution streak">
+  <img src="https://streak-stats.demolab.com/?user=Mbaka-cmd&background=141414&hide_border=true&ring=C9A24B&fire=C9A24B&currStreakNum=EDE6D3&sideNums=EDE6D3&currStreakLabel=C9A24B&sideLabels=EDE6D3&dates=8A8A8A" alt="Public contribution streak">
 </p>
 
 <p align="center">
@@ -53,16 +53,91 @@ Engineering capabilities across the systems that African businesses and schools 
 - **Fintech and API integrations:** M-Pesa STK Push, payment verification, REST APIs, JWT, webhooks, SMS
 - **Hardware and software integration:** RFID, sensors, GPS, microcontrollers, IoT workflows
 
-## STACK
+## TECHNOLOGY
 
-| | |
+Grouped by how I actually use each tool.
+
+| Level | Technologies |
 | :-- | :-- |
-| **Backend** | Python, Django, Django REST Framework, Flask |
-| **Databases** | PostgreSQL, SQLite, SQLAlchemy |
-| **Frontend** | HTML5, CSS3, JavaScript |
-| **Infrastructure** | Linux, Git, GitHub Actions, Nginx, Gunicorn |
-| **Integrations** | M-Pesa Daraja, REST APIs, JWT, Africa's Talking |
-| **Exploring** | React, IoT, embedded systems, AI integration |
+| **Practical experience** | Python, Django, Django REST Framework, PostgreSQL, HTML5, CSS3, JavaScript, REST APIs, M-Pesa Daraja, Africa's Talking, Git, GitHub |
+| **Familiarity and working knowledge** | Flask, SQLAlchemy, SQLite, JWT, Linux, Nginx, Gunicorn, GitHub Actions |
+| **Currently exploring** | React, IoT and embedded systems, AI integration |
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,django,postgres,js,html,css,git,github&theme=dark" alt="Practical experience: Python, Django, PostgreSQL, JavaScript, HTML, CSS, Git, GitHub">
+</p>
+
+## ARCHITECTURE NOTES
+
+Generic, educational diagrams. They do not represent any specific system.
+
+### Client-server architecture
+
+```mermaid
+flowchart LR
+    A["Browser / Client"] --> B["Frontend (HTML, CSS, JavaScript)"]
+    B -->|"HTTPS request"| C["Backend API"]
+    C -->|"Query"| D[("Database")]
+    D -->|"Result"| C
+    C -->|"JSON response"| B
+```
+
+The browser renders the interface and sends requests to a backend API. The API owns the rules and is the only component that talks to the database.
+
+### Backend request lifecycle
+
+```mermaid
+flowchart TD
+    A["HTTP request"] --> B["URL routing"]
+    B --> C["Authentication"]
+    C --> D["Validation"]
+    D --> E["Business logic"]
+    E --> F[("Database")]
+    F --> G["Response"]
+```
+
+Each request is routed, authenticated, validated and only then processed. Rejecting bad input early keeps business logic simple and the database consistent.
+
+### Database-driven business systems
+
+```mermaid
+flowchart LR
+    U["Users"] --> S["Application services"]
+    S --> E["Business entities: customers, orders, invoices"]
+    E --> R[("Relational database")]
+```
+
+Users act through application services, which enforce business rules on entities. The relational database keeps those entities consistent through keys, constraints and transactions.
+
+### Payment integration workflow
+
+```mermaid
+sequenceDiagram
+    participant C as Customer
+    participant A as Application
+    participant P as Payment provider
+    C->>A: Initiate payment
+    A->>P: Payment request
+    P-->>C: Payment prompt
+    P->>A: Callback or webhook
+    A->>A: Verify callback
+    A->>A: Update transaction once
+    A-->>C: Notification by SMS or email
+```
+
+The payment result arrives asynchronously as a callback. The application verifies it and updates the transaction exactly once, so a repeated callback cannot double-credit an account.
+
+### Deployment architecture
+
+```mermaid
+flowchart LR
+    D["Domain"] --> N["Nginx: reverse proxy and HTTPS"]
+    N --> G["Gunicorn: application server"]
+    G --> A["Django application"]
+    A --> P[("PostgreSQL")]
+```
+
+Nginx terminates HTTPS and forwards requests to Gunicorn, which runs the Django application against PostgreSQL.
 
 ## BUILDING FOR AFRICA
 
