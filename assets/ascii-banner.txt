@@ -1,0 +1,10 @@
+┌────────────────────────────────────────────┐
+│  MBaka-cmd                                 │
+│  ────────────────────────────────────────  │
+│  [01] software engineering                 │
+│  [02] backend architecture                 │
+│  [03] database systems                     │
+│  [04] business automation                  │
+│                                            │
+│  DESIGN → ENGINEER → DEPLOY                │
+└────────────────────────────────────────────┘
